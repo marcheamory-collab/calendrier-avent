@@ -19,7 +19,10 @@ $derniereCaseOuverte = ($mois === 12) ? $jourDuMois : 24;
 </head>
 <body>
     <h1>🎅 Calendrier de l'Avent</h1>
-    <p class="sous-titre">Décembre 2026</p>
+    <p class="sous-titre">
+        <?= (25 - (int) date('j')) ?> jour(s) avant Noël 🎄
+    </p>
+
 
     <div class="grille">
         <?php for ($jour = 1; $jour <= 24; $jour++): ?>
