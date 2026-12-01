@@ -10,5 +10,5 @@ Ouvrez ensuite http://app-name:808X dans votre navigateur.
 
 ## Binôme
 
-- Élève 1 : _amory_the best
+- Élève 1 : _amory_
 - Élève 2 : _côme_
